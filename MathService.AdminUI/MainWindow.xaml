@@ -1,0 +1,15 @@
+﻿<Window x:Class="MathService.AdminUI.Views.MainWindow"
+xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+Title="Math Admin Console" Height="300" Width="400">
+
+
+    <StackPanel Margin="20">
+        <TextBlock Text="Math Service Admin" FontSize="20" />
+        <TextBox Text="{Binding A}" />
+        <TextBox Text="{Binding B}" />
+        <Button Content="Add" Command="{Binding AddCommand}" />
+        <TextBlock Text="{Binding Result}" FontSize="16" />
+        <TextBlock Text="{Binding Status}" />
+    </StackPanel>
+</Window>
